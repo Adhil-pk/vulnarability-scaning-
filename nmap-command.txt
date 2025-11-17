@@ -1,0 +1,1 @@
+nmap --script vuln 127.0.0.1
